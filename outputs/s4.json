@@ -1,0 +1,17 @@
+﻿{
+  "job_title": "Software Engineer II",
+  "company": "Fintrack Inc.",
+  "location": "Karachi",
+  "employment_type": "full-time",
+  "remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_currency": null,
+  "skills": [
+    "React",
+    "Node.js",
+    "TypeScript",
+    "PostgreSQL"
+  ],
+  "application_deadline": "20/12/2026"
+}

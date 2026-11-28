@@ -1,0 +1,16 @@
+﻿{
+  "job_title": "jr data analyst",
+  "company": "BrightLoop",
+  "location": "Lahore",
+  "employment_type": "full time",
+  "remote": false,
+  "salary_min": 90000,
+  "salary_max": 120000,
+  "salary_currency": "PKR",
+  "skills": [
+    "excel",
+    "sql",
+    "power bi"
+  ],
+  "application_deadline": "5th Jan"
+}

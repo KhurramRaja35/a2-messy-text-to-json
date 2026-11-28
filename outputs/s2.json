@@ -1,0 +1,16 @@
+﻿{
+  "job_title": "Backend Engineer",
+  "company": "Nimbus Labs",
+  "location": null,
+  "employment_type": "contract",
+  "remote": true,
+  "salary_min": 4000,
+  "salary_max": 5500,
+  "salary_currency": "USD",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "AWS"
+  ],
+  "application_deadline": null
+}

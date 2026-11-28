@@ -1,0 +1,16 @@
+﻿{
+  "job_title": "part time graphic designer",
+  "company": "PixelPeople",
+  "location": null,
+  "employment_type": "part-time",
+  "remote": true,
+  "salary_min": 1200,
+  "salary_max": 1200,
+  "salary_currency": "USD",
+  "skills": [
+    "Photoshop",
+    "Illustrator",
+    "Figma"
+  ],
+  "application_deadline": null
+}
